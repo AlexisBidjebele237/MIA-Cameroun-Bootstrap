@@ -1,0 +1,240 @@
+/* Variables couleurs */
+
+:root {
+    --bs-primary: #007BFF;
+    --bs-secondary: #6c757d;
+    --bs-success: #28A745;
+    --bs-dark: #000000;
+    --bs-body-font-family: 'Open Sans', sans-serif;
+    --font-titles: 'Montserrat', sans-serif;
+    --code-font: 'Fira Code', monospace;
+}
+
+/* tipographie */
+body {
+    font-family: var(--bs-body-font-family);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-title,
+.navbar-brand {
+    font-family: var(--font-titles);
+}
+
+.text-gradient {
+    background: linear-gradient(45deg, #007BFF, #28A745);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.letter-spacing-2 {
+    letter-spacing: 2px;
+}
+
+/* Navbar Customization */
+.navbar {
+    backdrop-filter: blur(10px);
+    background-color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: #333 !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--bs-primary) !important;
+}
+
+.nav-cta {
+    color: rgba(27, 26, 26, 0.151) !important;
+    transition: transform 0.3s;
+}
+
+.nav-cta:hover {
+    transform: translateY(-2px);
+    background-color: #0056b3;
+}
+
+/* Hero */
+.hero-section {
+    min-height: 90vh;
+    padding-top: 80px;
+    background-color: #000;
+}
+
+.hero-bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(0, 123, 255, 0.2) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(40, 167, 69, 0.15) 0%, transparent 40%),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.8) 0%, #000 100%);
+    z-index: 0;
+}
+
+.hero-visual-tech {
+    position: relative;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tech-circle {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.c1 {
+    width: 350px;
+    height: 350px;
+    border-color: rgba(0, 123, 255, 0.3);
+    border-style: dashed;
+    animation: spin 20s linear infinite;
+}
+
+.c2 {
+    width: 250px;
+    height: 250px;
+    background: radial-gradient(circle, rgba(0, 123, 255, 0.1) 0%, transparent 70%);
+    box-shadow: 0 0 50px rgba(0, 123, 255, 0.2);
+}
+
+.tech-code-snippet {
+    position: absolute;
+    bottom: 20px;
+    right: 0;
+    background: rgba(0, 0, 0, 0.8);
+    border: 1px solid #333;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-family: var(--code-font);
+    color: #28A745;
+    font-size: 0.9rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    transform: rotate(-5deg);
+    transition: transform 0.3s;
+}
+
+.tech-code-snippet:hover {
+    transform: rotate(0deg) scale(1.05);
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Cards et Icons */
+.card-icon-wrapper {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: transform 0.3s;
+}
+
+.bg-primary-soft {
+    background-color: rgba(0, 123, 255, 0.1);
+}
+
+.bg-success-soft {
+    background-color: rgba(40, 167, 69, 0.1);
+}
+
+.bg-info-soft {
+    background-color: rgba(23, 162, 184, 0.1);
+}
+
+.bg-light-gradient {
+    background: linear-gradient(180deg, #FFFFFF 0%, #F8F9FA 100%);
+}
+
+.shadow-hover {
+    transition: all 0.3s ease;
+}
+
+.shadow-hover:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, .075) !important;
+}
+
+/* Titres */
+.title-line {
+    width: 80px;
+    height: 4px;
+    background: var(--bs-primary);
+    border-radius: 2px;
+}
+
+/* Programmes */
+.program-bg-1 {
+    background: linear-gradient(135deg, #0d6efd 0%, #000 100%);
+    position: relative;
+}
+
+.program-bg-2 {
+    background: linear-gradient(135deg, #198754 0%, #000 100%);
+}
+
+.program-bg-3 {
+    background: linear-gradient(135deg, #0dcaf0 0%, #000 100%);
+}
+
+/* Animations et Effects */
+.drift-effect:hover {
+    animation: drift 0.5s ease;
+}
+
+.hover-scale {
+    transition: transform 0.2s;
+    display: inline-block;
+}
+
+.hover-scale:hover {
+    transform: scale(1.2);
+}
+
+/* Contrôles du formulaire */
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.1);
+    border-color: var(--bs-primary);
+}
+
+/* Utilitaires */
+.opacity-90 {
+    opacity: 0.9;
+}
+
+.opacity-75 {
+    opacity: 0.75;
+}
+
+/* Ajustements Responsive */
+@media (max-width: 991px) {
+    .hero-section {
+        padding-top: 100px;
+        /* espace pour la barre de navigation fixe */
+        text-align: center;
+    }
+
+    .hero-text {
+        margin-bottom: 2rem;
+    }
+}
